@@ -1,0 +1,6 @@
+test,version,target_rps,duration_s,workers,completed,success,failed,actual_rps,p95_ms,skipped_slots,target_slots
+visual,V2,50,30,5,1085,1085,0,36.1,10.1,,1500
+visual,V3,50,30,5,1474,1474,0,49.1,8.2,26,1500
+visual,V3,100,30,5,2021,2021,0,67.1,10.9,979,3000
+headless,diagnostic,100,15,5,1500,1500,0,100.0,,,1500
+visual,V4,100,30,5,2975,2975,0,98.8,10.7,25,3000
