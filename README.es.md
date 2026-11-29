@@ -1,4 +1,4 @@
-<!-- Approved banner pending upload: blackarch-traffic-ops-banner.png -->
+![BLACKARCH OPS | Traffic Ops](<BlackArch Traffic Ops Cyberpunk Banner.png>)
 <h1 align="center">BlackArch OPS | Traffic Ops</h1>
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
 
